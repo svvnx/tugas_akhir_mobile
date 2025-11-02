@@ -1,0 +1,33 @@
+name: project_akhir_mobile
+description: A new Flutter project
+version: 1.0.0+1 # Boleh ditambahkan
+
+environment:
+  sdk: ">=3.0.0 <4.0.0" # Sudah benar
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.1.2
+  # --- UI & Utility ---
+  google_fonts: ^6.2.0
+  cupertino_icons: ^1.0.6 # Update versi
+
+  # --- Core Features ---
+  http: ^1.2.1 # Update versi untuk API
+  provider: ^6.1.2 # Update versi untuk State Management
+  shared_preferences: ^2.2.3
+
+  # --- LOCAL DATABASE (WAJIB DITAMBAH) ---
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.3 # Diperlukan untuk inisialisasi Hive
+
+dev_dependencies:
+  flutter_lints: ^3.0.1
+  flutter_test:
+    sdk: flutter
+
+  # --- CODE GENERATION (WAJIB DITAMBAH) ---
+  build_runner: ^2.4.9
+  hive_generator: ^2.0.1
